@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Grand Hotel - Mehmonxona</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: #f5f5f5; }
+        header { background: linear-gradient(135deg, #1a237e, #283593); color: white; padding: 1rem; }
+        nav { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        .menu { list-style: none; display: flex; gap: 20px; }
+        .menu a { color: white; text-decoration: none; }
+        main { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+        .hero { background: linear-gradient(135deg, #1a237e, #3949ab); color: white; padding: 3rem; border-radius: 20px; text-align: center; margin-bottom: 2rem; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .booking-form { background: white; padding: 1.5rem; border-radius: 15px; display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 2rem; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .booking-form input, .booking-form select { padding: 0.8rem; border: 1px solid #ddd; border-radius: 5px; flex: 1; min-width: 150px; }
+        .booking-form button { background: #1a237e; color: white; border: none; padding: 0.8rem 2rem; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        h2 { color: #1a237e; margin-bottom: 1rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        .card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+        .card-img { height: 180px; background: linear-gradient(135deg, #e8eaf6, #c5cae9); display: flex; align-items: center; justify-content: center; font-size: 4rem; }
+        .card-body { padding: 1rem; }
+        .card h3 { color: #1a237e; margin-bottom: 0.5rem; }
+        .card .stars { color: #ffc107; margin-bottom: 0.5rem; }
+        .card .price { color: #1a237e; font-size: 1.3rem; font-weight: bold; margin: 0.5rem 0; }
+        .card button { background: #1a237e; color: white; border: none; padding: 0.8rem; border-radius: 5px; width: 100%; cursor: pointer; }
+        .features { display: flex; justify-content: center; gap: 40px; margin: 2rem 0; }
+        .features div { text-align: center; }
+        .features span { font-size: 2rem; }
+        footer { background: #1a237e; color: white; text-align: center; padding: 1.5rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🏨 Grand Hotel</div>
+            <ul class="menu">
+                <li><a href="#">Bosh</a></li>
+                <li><a href="#">Xonalar</a></li>
+                <li><a href="#">Xizmatlar</a></li>
+                <li><a href="#">Aloqa</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Luxe Mehmonxona Tajribasi</h1>
+            <p>Eng yaxshi xizmat va konfort. Endi bron qiling!</p>
+        </section>
+        <div class="booking-form">
+            <input type="date" placeholder="Kirish">
+            <input type="date" placeholder="Chiqish">
+            <select><option>1 kishi</option><option>2 kishi</option><option>3+ kishi</option></select>
+            <button>Bron Qilish</button>
+        </div>
+        <h2>🛏️ Mavjud Xonalar</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img">🛏️</div>
+                <div class="card-body">
+                    <h3>Standart Xona</h3>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                    <p>1 kishi, tog' manzarali</p>
+                    <p class="price">250,000 so'm / kecha</p>
+                    <button>Bron Qilish</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">🛋️</div>
+                <div class="card-body">
+                    <h3>Lux Xona</h3>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>2 kishi, jakuzi, WIFI</p>
+                    <p class="price">450,000 so'm / kecha</p>
+                    <button>Bron Qilish</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">🏰</div>
+                <div class="card-body">
+                    <h3>Prezident Suite</h3>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>4 kishi, hovli, bassen</p>
+                    <p class="price">1,200,000 so'm / kecha</p>
+                    <button>Bron Qilish</button>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img">👨‍👩‍👧</div>
+                <div class="card-body">
+                    <h3>Oilaviy Xona</h3>
+                    <div class="stars">⭐⭐⭐⭐</div>
+                    <p>3 kishi, bolalar bog'i</p>
+                    <p class="price">380,000 so'm / kecha</p>
+                    <button>Bron Qilish</button>
+                </div>
+            </div>
+        </div>
+        <div class="features">
+            <div><span>🍳</span><h3>Nonushta</h3></div>
+            <div><span>🏊</span><h3>Basen</h3></div>
+            <div><span>💪</span><h3>Sport zal</h3></div>
+            <div><span>🚗</span><h3>Avtoturargoh</h3></div>
+            <div><span>📶</span><h3>WIFI</h3></div>
+        </div>
+    </main>
+    <footer><p>&copy; 2026 Grand Hotel | Tel: +998 90 000-22-33</p></footer>
+</body>
+</html>
